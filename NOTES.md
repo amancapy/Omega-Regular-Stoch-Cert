@@ -23,9 +23,10 @@ fixed or derived from the probability bound; only `beta` is learned.
   while the hinge loss is local, so `V_safe` developed flat regions. An affine skip on `V_safe`,
   initialised like the paper's template, fixed this (at most 0.2%).
 - CEGIS: held-out worst points replayed during training; the hard benchmarks improved by 2-3x.
-- Product walks: the uniform test set is dominated by unreachable states and under-reports violations
-  by 10-25x. Sampling actual product walks exposed 2.2-5.3%. Training on walks with early-heavy
-  weights reduced this to about 2.4%.
+- Product walks: the uniform test set is dominated by unreachable states, so it looks much better
+  than a real run. On the same joint metric (fraction of states with any violation) the uniform
+  sample reports about 0.3% against 2-5% on walks. Training on walks with early-heavy weights
+  brought the walk rate down to about 2.4%.
 - Specification matrix: all nine patterns with a shipped automaton train; worst 1.04%.
 - Cross-specification transfer: a shared trunk gives a small improvement at three times the cost; not
   adopted.
@@ -39,6 +40,9 @@ fixed or derived from the probability bound; only `beta` is learned.
 - Formal verification: a pointwise falsifier and a naive interval verifier did not work. A
   logRASM-style loop, with Lipschitz regularisation and training at the verifier's margin, verified two
   1-D benchmarks.
+
+Two things were left open: a quadratic/radial prior for rotation systems, and the 3-D version of the
+specification matrix.
 
 ## Caveats
 
