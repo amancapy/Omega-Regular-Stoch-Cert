@@ -4,6 +4,10 @@ A neural-network replacement for the template-based synthesis of limit-determini
 supermartingale (LDBSM) certificates. The original artifact is left unchanged in `src/`; the learner
 and the extra benchmarks are in `learn/` and `src/benchmark/`.
 
+Repository: https://github.com/amancapy/Omega-Regular-Stoch-Cert
+
+Course project for Formal Methods for AI (4343FMFAIY), Leiden University, 2026.
+
 ## Setup
 
 Python 3.12+ and PyTorch:
